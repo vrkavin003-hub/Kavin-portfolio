@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="teal-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b8f84"/>
+      <stop offset="1" stop-color="#0f615d"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="20" dy="24" stdDeviation="9" flood-color="#073b3a" flood-opacity=".42"/>
+    </filter>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".7" fill="#ffffff" opacity=".08"/>
+      <circle cx="9" cy="7" r=".7" fill="#0a3f3d" opacity=".10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#teal-bg)"/>
+  <rect width="1200" height="720" fill="url(#grain)" opacity=".75"/>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="82" y="465" width="250" height="66" rx="3" fill="#e8dfd5"/>
+    <text x="207" y="510" fill="#9b8777" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" letter-spacing="2">SKILLS</text>
+
+    <rect x="802" y="120" width="280" height="68" rx="3" fill="#e8dfd5"/>
+    <text x="942" y="165" fill="#9b8777" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" letter-spacing="1">SUCCESS</text>
+  </g>
+
+  <g fill="#e8dfd5" stroke="#d7cec4" stroke-width="8" filter="url(#soft-shadow)">
+    <g transform="translate(520 175)">
+      <circle r="96"/>
+      <circle r="37" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="0" cy="-62" r="22" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="58" cy="-22" r="22" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="36" cy="52" r="22" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-36" cy="52" r="22" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-58" cy="-22" r="22" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <path d="M-18-18 18 18M18-18-18 18" stroke="#0d5551" stroke-width="14" stroke-linecap="round"/>
+      <g stroke="#e8dfd5" stroke-width="18">
+        <path d="M0-119v-34M0 119v34M119 0h34M-119 0h-34M84-84l24-24M-84 84l-24 24M84 84l24 24M-84-84l-24-24"/>
+      </g>
+    </g>
+
+    <g transform="translate(417 338) rotate(15)">
+      <circle r="92"/>
+      <circle r="28" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="0" cy="-58" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="50" cy="-30" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="50" cy="30" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="0" cy="58" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-50" cy="30" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-50" cy="-30" r="20" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <g stroke="#e8dfd5" stroke-width="16">
+        <path d="M0-114v-32M0 114v32M114 0h32M-114 0h-32M80-80l22-22M-80 80l-22 22M80 80l22 22M-80-80l-22-22"/>
+      </g>
+    </g>
+
+    <g transform="translate(260 338) rotate(-20)">
+      <circle r="66"/>
+      <circle r="21" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="0" cy="-41" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="36" cy="-21" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="36" cy="21" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="0" cy="41" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-36" cy="21" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <circle cx="-36" cy="-21" r="15" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <g stroke="#e8dfd5" stroke-width="12">
+        <path d="M0-82v-24M0 82v24M82 0h24M-82 0h-24M58-58l17-17M-58 58l-17 17M58 58l17 17M-58-58l-17-17"/>
+      </g>
+    </g>
+
+    <g transform="translate(712 224) rotate(12)">
+      <circle r="48"/>
+      <circle r="16" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <g stroke="#e8dfd5" stroke-width="11">
+        <path d="M0-62v-20M0 62v20M62 0h20M-62 0h-20M44-44l14-14M-44 44l-14 14M44 44l14 14M-44-44l-14-14"/>
+      </g>
+    </g>
+
+    <g transform="translate(172 418) rotate(28)">
+      <circle r="36"/>
+      <circle r="12" fill="url(#teal-bg)" stroke="#0d5551"/>
+      <g stroke="#e8dfd5" stroke-width="8">
+        <path d="M0-47v-16M0 47v16M47 0h16M-47 0h-16M33-33l11-11M-33 33l-11 11M33 33l11 11M-33-33l-11-11"/>
+      </g>
+    </g>
+  </g>
+
+  <path d="M330 352 C392 315 442 290 500 242 S632 203 704 221" fill="none" stroke="#e8dfd5" stroke-width="12" stroke-linecap="round" opacity=".92"/>
+  <rect x="1082" y="150" width="70" height="17" fill="#bcb0a5" opacity=".75"/>
+</svg>

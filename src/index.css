@@ -571,6 +571,21 @@ path {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
+  background:
+    linear-gradient(90deg, rgba(244, 241, 222, 0.96), rgba(244, 241, 222, 0.86), rgba(244, 241, 222, 0.72)),
+    url(/assets/images/AboutSkillsSuccess.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.dark-theme .about-page {
+  background:
+    linear-gradient(90deg, rgba(38, 70, 83, 0.96), rgba(38, 70, 83, 0.88), rgba(38, 70, 83, 0.7)),
+    url(/assets/images/AboutSkillsSuccess.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .about-page section {
   width: 50%;

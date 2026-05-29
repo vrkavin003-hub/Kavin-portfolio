@@ -1,0 +1,14 @@
+Readme.txt
+node_modules
+.parcel-cache
+resume.html
+.env
+dist/
+.npm-cache/
+.chrome-profile*/
+source-download/
+*.log
+*.err
+qa-*.png
+.codex-static-server.cjs
+{}

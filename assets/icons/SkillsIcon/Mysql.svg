@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>MySQL</title>
+  <ellipse cx="64" cy="28" rx="42" ry="18" fill="#00758f"/>
+  <path fill="#00758f" d="M22 28v44c0 10 19 18 42 18s42-8 42-18V28c0 10-19 18-42 18S22 38 22 28Z"/>
+  <path fill="#f29111" d="M106 72v18c0 10-19 18-42 18s-42-8-42-18V72c0 10 19 18 42 18s42-8 42-18Z"/>
+  <text x="64" y="76" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">SQL</text>
+</svg>

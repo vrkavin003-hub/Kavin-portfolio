@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Bootstrap</title>
+  <rect width="128" height="128" rx="26" fill="#7952b3"/>
+  <path fill="#fff" d="M39 26h33c14 0 23 7 23 18 0 8-4 14-12 17 10 3 16 10 16 20 0 14-10 21-27 21H39V26Zm18 31h13c6 0 9-3 9-8s-3-8-9-8H57v16Zm0 30h15c7 0 11-3 11-9s-4-9-11-9H57v18Z"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>C++</title>
+  <path fill="#00599c" d="M64 8 113 36v56l-49 28-49-28V36L64 8Z"/>
+  <path fill="#004482" d="M64 8v112l49-28V36L64 8Z"/>
+  <text x="58" y="78" fill="#fff" font-family="Arial, sans-serif" font-size="43" font-weight="700" text-anchor="middle">C</text>
+  <path fill="#fff" d="M82 48h7v9h9v7h-9v9h-7v-9h-9v-7h9v-9Zm25 0h7v9h9v7h-9v9h-7v-9h-9v-7h9v-9Z"/>
+</svg>

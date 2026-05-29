@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 700">
+  <rect width="1260" height="700" fill="#264653"/>
+  <rect x="80" y="62" width="1100" height="576" rx="26" fill="#f4f1de"/>
+  <rect x="80" y="62" width="1100" height="70" rx="26" fill="#19313b"/>
+  <circle cx="120" cy="98" r="8" fill="#ff6655"/>
+  <circle cx="150" cy="98" r="8" fill="#f7c35f"/>
+  <circle cx="180" cy="98" r="8" fill="#4cd964"/>
+  <text x="235" y="108" fill="#f4f1de" font-family="Arial, sans-serif" font-size="22" font-weight="700">ERP Frontend Dashboard</text>
+  <rect x="115" y="158" width="210" height="440" rx="18" fill="#1f3b47"/>
+  <circle cx="160" cy="210" r="22" fill="#e76f51"/>
+  <rect x="200" y="198" width="90" height="10" rx="5" fill="#f4f1de"/>
+  <rect x="145" y="270" width="145" height="16" rx="8" fill="#f4f1de" opacity=".9"/>
+  <rect x="145" y="315" width="145" height="16" rx="8" fill="#f4f1de" opacity=".7"/>
+  <rect x="145" y="360" width="145" height="16" rx="8" fill="#f4f1de" opacity=".7"/>
+  <rect x="145" y="405" width="145" height="16" rx="8" fill="#f4f1de" opacity=".7"/>
+  <rect x="365" y="158" width="760" height="88" rx="18" fill="#fff"/>
+  <text x="405" y="210" fill="#264653" font-family="Arial, sans-serif" font-size="36" font-weight="800">Operations Overview</text>
+  <rect x="365" y="280" width="220" height="130" rx="18" fill="#fff"/>
+  <rect x="615" y="280" width="220" height="130" rx="18" fill="#fff"/>
+  <rect x="865" y="280" width="260" height="130" rx="18" fill="#fff"/>
+  <text x="405" y="330" fill="#e76f51" font-family="Arial, sans-serif" font-size="42" font-weight="800">128</text>
+  <text x="655" y="330" fill="#e76f51" font-family="Arial, sans-serif" font-size="42" font-weight="800">42</text>
+  <text x="905" y="330" fill="#e76f51" font-family="Arial, sans-serif" font-size="42" font-weight="800">96%</text>
+  <rect x="365" y="445" width="480" height="153" rx="18" fill="#fff"/>
+  <polyline points="410,555 465,515 520,535 575,485 635,505 700,470 800,500" fill="none" stroke="#e76f51" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="875" y="445" width="250" height="153" rx="18" fill="#fff"/>
+  <circle cx="1000" cy="520" r="55" fill="none" stroke="#264653" stroke-width="20"/>
+  <path d="M1000 465a55 55 0 0 1 52 72" fill="none" stroke="#e76f51" stroke-width="20" stroke-linecap="round"/>
+</svg>
